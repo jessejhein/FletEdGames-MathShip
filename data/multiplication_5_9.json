@@ -1,0 +1,29 @@
+{
+  "facts": [
+    { "fact": "5x5", "left_factor": 5, "right_factor": 5, "answer": 25, "variants": ["5 × 5", "What is 5 × 5?", "5 groups of 5"] },
+    { "fact": "5x6", "left_factor": 5, "right_factor": 6, "answer": 30, "variants": ["5 × 6", "What is 5 × 6?", "6 groups of 5"] },
+    { "fact": "5x7", "left_factor": 5, "right_factor": 7, "answer": 35, "variants": ["5 × 7", "What is 5 × 7?", "7 groups of 5"] },
+    { "fact": "5x8", "left_factor": 5, "right_factor": 8, "answer": 40, "variants": ["5 × 8", "What is 5 × 8?", "8 groups of 5"] },
+    { "fact": "5x9", "left_factor": 5, "right_factor": 9, "answer": 45, "variants": ["5 × 9", "What is 5 × 9?", "9 groups of 5"] },
+    { "fact": "6x5", "left_factor": 6, "right_factor": 5, "answer": 30, "variants": ["6 × 5", "What is 6 × 5?", "5 groups of 6"] },
+    { "fact": "6x6", "left_factor": 6, "right_factor": 6, "answer": 36, "variants": ["6 × 6", "What is 6 × 6?", "6 groups of 6"] },
+    { "fact": "6x7", "left_factor": 6, "right_factor": 7, "answer": 42, "variants": ["6 × 7", "What is 6 × 7?", "7 groups of 6"] },
+    { "fact": "6x8", "left_factor": 6, "right_factor": 8, "answer": 48, "variants": ["6 × 8", "What is 6 × 8?", "8 groups of 6"] },
+    { "fact": "6x9", "left_factor": 6, "right_factor": 9, "answer": 54, "variants": ["6 × 9", "What is 6 × 9?", "9 groups of 6"] },
+    { "fact": "7x5", "left_factor": 7, "right_factor": 5, "answer": 35, "variants": ["7 × 5", "What is 7 × 5?", "5 groups of 7"] },
+    { "fact": "7x6", "left_factor": 7, "right_factor": 6, "answer": 42, "variants": ["7 × 6", "What is 7 × 6?", "6 groups of 7"] },
+    { "fact": "7x7", "left_factor": 7, "right_factor": 7, "answer": 49, "variants": ["7 × 7", "What is 7 × 7?", "7 groups of 7"] },
+    { "fact": "7x8", "left_factor": 7, "right_factor": 8, "answer": 56, "variants": ["7 × 8", "What is 7 × 8?", "8 groups of 7"] },
+    { "fact": "7x9", "left_factor": 7, "right_factor": 9, "answer": 63, "variants": ["7 × 9", "What is 7 × 9?", "9 groups of 7"] },
+    { "fact": "8x5", "left_factor": 8, "right_factor": 5, "answer": 40, "variants": ["8 × 5", "What is 8 × 5?", "5 groups of 8"] },
+    { "fact": "8x6", "left_factor": 8, "right_factor": 6, "answer": 48, "variants": ["8 × 6", "What is 8 × 6?", "6 groups of 8"] },
+    { "fact": "8x7", "left_factor": 8, "right_factor": 7, "answer": 56, "variants": ["8 × 7", "What is 8 × 7?", "7 groups of 8"] },
+    { "fact": "8x8", "left_factor": 8, "right_factor": 8, "answer": 64, "variants": ["8 × 8", "What is 8 × 8?", "8 groups of 8"] },
+    { "fact": "8x9", "left_factor": 8, "right_factor": 9, "answer": 72, "variants": ["8 × 9", "What is 8 × 9?", "9 groups of 8"] },
+    { "fact": "9x5", "left_factor": 9, "right_factor": 5, "answer": 45, "variants": ["9 × 5", "What is 9 × 5?", "5 groups of 9"] },
+    { "fact": "9x6", "left_factor": 9, "right_factor": 6, "answer": 54, "variants": ["9 × 6", "What is 9 × 6?", "6 groups of 9"] },
+    { "fact": "9x7", "left_factor": 9, "right_factor": 7, "answer": 63, "variants": ["9 × 7", "What is 9 × 7?", "7 groups of 9"] },
+    { "fact": "9x8", "left_factor": 9, "right_factor": 8, "answer": 72, "variants": ["9 × 8", "What is 9 × 8?", "8 groups of 9"] },
+    { "fact": "9x9", "left_factor": 9, "right_factor": 9, "answer": 81, "variants": ["9 × 9", "What is 9 × 9?", "9 groups of 9"] }
+  ]
+}

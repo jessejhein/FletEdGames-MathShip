@@ -1,0 +1,359 @@
+[[words]]
+word = "CAT"
+category = "animals"
+hints = ["A common house pet", "It may chase a mouse", "It says meow"]
+
+[[words]]
+word = "DOG"
+category = "animals"
+hints = ["A loyal family pet", "It may bark at strangers", "It likes walks and fetch"]
+
+[[words]]
+word = "FROG"
+category = "animals"
+hints = ["It can hop far", "It likes ponds and wet places", "It says ribbit"]
+
+[[words]]
+word = "DEER"
+category = "animals"
+hints = ["It lives in forests and fields", "It may have antlers", "It runs very fast"]
+
+[[words]]
+word = "HORSE"
+category = "animals"
+hints = ["People can ride it", "It lives in a stable", "It may gallop across a field"]
+
+[[words]]
+word = "TIGER"
+category = "animals"
+hints = ["A big striped cat", "It is a strong hunter", "It has orange and black fur"]
+
+[[words]]
+word = "RABBIT"
+category = "animals"
+hints = ["It has long ears", "It likes carrots in stories", "It can hop quickly"]
+
+[[words]]
+word = "MONKEY"
+category = "animals"
+hints = ["It can swing from branches", "It lives in groups", "It has a long tail"]
+
+[[words]]
+word = "PENGUIN"
+category = "animals"
+hints = ["A bird that cannot fly", "It waddles on ice", "It swims very well"]
+
+[[words]]
+word = "ELEPHANT"
+category = "animals"
+hints = ["It has a long trunk", "It is one of the largest land animals", "It has big floppy ears"]
+
+[[words]]
+word = "DOLPHIN"
+category = "animals"
+hints = ["It lives in the ocean", "It is known for being smart", "It leaps from the water"]
+
+[[words]]
+word = "GIRAFFE"
+category = "animals"
+hints = ["It has a very long neck", "It eats leaves high in trees", "It has spots on its coat"]
+
+[[words]]
+word = "TREE"
+category = "nature"
+hints = ["It has bark and leaves", "Birds may build nests in it", "It grows from a seed"]
+
+[[words]]
+word = "RAIN"
+category = "nature"
+hints = ["Water falls from clouds", "You might need boots or an umbrella", "It helps plants grow"]
+
+[[words]]
+word = "ROCK"
+category = "nature"
+hints = ["It is hard and solid", "You may find one on a trail", "It is smaller than a boulder"]
+
+[[words]]
+word = "LEAF"
+category = "nature"
+hints = ["It grows on a branch", "It may change color in fall", "It helps a plant make food"]
+
+[[words]]
+word = "RIVER"
+category = "nature"
+hints = ["Water flows through it", "It can wind across land", "It may lead to a lake or sea"]
+
+[[words]]
+word = "OCEAN"
+category = "nature"
+hints = ["A huge body of salt water", "Waves roll across it", "Many sea animals live there"]
+
+[[words]]
+word = "FOREST"
+category = "nature"
+hints = ["A place filled with trees", "You may hear birds and insects there", "It is home to many wild animals"]
+
+[[words]]
+word = "DESERT"
+category = "nature"
+hints = ["A very dry place", "It gets little rain", "Camels are often linked with it"]
+
+[[words]]
+word = "VOLCANO"
+category = "nature"
+hints = ["It can erupt with lava", "It is a mountain with an opening", "Ash may come out of it"]
+
+[[words]]
+word = "GLACIER"
+category = "nature"
+hints = ["A giant moving sheet of ice", "It forms in very cold places", "It moves slowly over land"]
+
+[[words]]
+word = "THUNDER"
+category = "nature"
+hints = ["You hear it during a storm", "It often follows lightning", "It can sound very loud"]
+
+[[words]]
+word = "WATERFALL"
+category = "nature"
+hints = ["Water drops over a cliff", "It makes a rushing sound", "Mist may rise from below it"]
+
+[[words]]
+word = "CAKE"
+category = "food"
+hints = ["A sweet baked treat", "It is often served at birthdays", "It may have frosting on top"]
+
+[[words]]
+word = "SOUP"
+category = "food"
+hints = ["You eat it with a spoon", "It is often warm", "It can be served in a bowl"]
+
+[[words]]
+word = "PEAR"
+category = "food"
+hints = ["A sweet fruit", "It is green or yellow", "It has a narrow top and round bottom"]
+
+[[words]]
+word = "RICE"
+category = "food"
+hints = ["Small grains cooked in water", "It is served in many meals", "It can be white or brown"]
+
+[[words]]
+word = "APPLE"
+category = "food"
+hints = ["A crisp fruit", "It may be red, green, or yellow", "It grows on a tree"]
+
+[[words]]
+word = "BREAD"
+category = "food"
+hints = ["It is baked in an oven", "Toast is made from it", "Slices are used for sandwiches"]
+
+[[words]]
+word = "COOKIE"
+category = "food"
+hints = ["A small sweet snack", "It may have chocolate chips", "It is baked on a tray"]
+
+[[words]]
+word = "CARROT"
+category = "food"
+hints = ["An orange vegetable", "Rabbits are linked with it in stories", "It grows underground"]
+
+[[words]]
+word = "PANCAKE"
+category = "food"
+hints = ["A flat breakfast food", "It is cooked on a griddle", "Syrup is often poured on it"]
+
+[[words]]
+word = "POPCORN"
+category = "food"
+hints = ["A snack made from corn", "It pops when heated", "People eat it at movies"]
+
+[[words]]
+word = "LASAGNA"
+category = "food"
+hints = ["A baked pasta dish", "It has layers", "It may include cheese and sauce"]
+
+[[words]]
+word = "SPINACH"
+category = "food"
+hints = ["A leafy green vegetable", "It can be used in salads", "It is known for being healthy"]
+
+[[words]]
+word = "CAR"
+category = "vehicles"
+hints = ["A common road vehicle", "Many families ride in one", "It has four wheels"]
+
+[[words]]
+word = "BOAT"
+category = "vehicles"
+hints = ["It travels on water", "It may have oars or a motor", "It can float on a lake"]
+
+[[words]]
+word = "BIKE"
+category = "vehicles"
+hints = ["It has two wheels", "You pedal it", "You may wear a helmet while riding"]
+
+[[words]]
+word = "BUS"
+category = "vehicles"
+hints = ["It carries many people", "Students may ride one to school", "It is bigger than a car"]
+
+[[words]]
+word = "TRAIN"
+category = "vehicles"
+hints = ["It runs on tracks", "It can pull many cars", "It may carry people or cargo"]
+
+[[words]]
+word = "TRUCK"
+category = "vehicles"
+hints = ["It carries heavy loads", "It is larger than a car", "Some have big cargo beds"]
+
+[[words]]
+word = "CANOE"
+category = "vehicles"
+hints = ["A narrow boat", "It is moved with a paddle", "People use it on rivers and lakes"]
+
+[[words]]
+word = "ROCKET"
+category = "vehicles"
+hints = ["It blasts into space", "It uses powerful engines", "It lifts off from a launch pad"]
+
+[[words]]
+word = "AIRPLANE"
+category = "vehicles"
+hints = ["It flies in the sky", "It has wings and engines", "It carries passengers over long distances"]
+
+[[words]]
+word = "SUBMARINE"
+category = "vehicles"
+hints = ["It travels underwater", "It can dive below the surface", "It moves through the sea"]
+
+[[words]]
+word = "HELICOPTER"
+category = "vehicles"
+hints = ["Its blades spin above it", "It can hover in one place", "It can land in small areas"]
+
+[[words]]
+word = "MOTORCYCLE"
+category = "vehicles"
+hints = ["A motor vehicle with two wheels", "Riders wear helmets", "It is smaller than a car"]
+
+[[words]]
+word = "MOON"
+category = "space"
+hints = ["It shines in the night sky", "Earth travels with it nearby", "It changes shape through the month"]
+
+[[words]]
+word = "MARS"
+category = "space"
+hints = ["A planet beyond Earth", "It is known as the red planet", "Robots have explored it"]
+
+[[words]]
+word = "STAR"
+category = "space"
+hints = ["It twinkles at night", "The Sun is one of these", "It gives off light"]
+
+[[words]]
+word = "SUN"
+category = "space"
+hints = ["It lights Earth during the day", "It is a star", "It helps keep our planet warm"]
+
+[[words]]
+word = "COMET"
+category = "space"
+hints = ["It travels through space", "It may have a glowing tail", "It is made of ice and dust"]
+
+[[words]]
+word = "ORBIT"
+category = "space"
+hints = ["A path around a planet or star", "The Moon follows one around Earth", "Satellites travel in one"]
+
+[[words]]
+word = "PLANET"
+category = "space"
+hints = ["A world in space", "It moves around a star", "Earth is one"]
+
+[[words]]
+word = "GALAXY"
+category = "space"
+hints = ["A huge group of stars", "The Milky Way is one", "It is larger than a solar system"]
+
+[[words]]
+word = "ASTEROID"
+category = "space"
+hints = ["A rocky object in space", "Many travel between Mars and Jupiter", "It is smaller than a planet"]
+
+[[words]]
+word = "ASTRONAUT"
+category = "space"
+hints = ["A person trained for space travel", "This explorer may float in zero gravity", "They may wear a space suit"]
+
+[[words]]
+word = "SATELLITE"
+category = "space"
+hints = ["An object in orbit", "Some send signals back to Earth", "Some are made by people"]
+
+[[words]]
+word = "TELESCOPE"
+category = "space"
+hints = ["It helps people see faraway objects", "Astronomers use it", "It makes stars and planets easier to study"]
+
+[[words]]
+word = "HAND"
+category = "body"
+hints = ["It is at the end of your arm", "It has fingers", "You use it to wave"]
+
+[[words]]
+word = "KNEE"
+category = "body"
+hints = ["It bends when you walk", "It is a joint in your leg", "You might scrape it when you fall"]
+
+[[words]]
+word = "EYE"
+category = "body"
+hints = ["You use it to see", "You blink it", "You have one on each side of your nose"]
+
+[[words]]
+word = "ARM"
+category = "body"
+hints = ["It reaches from shoulder to hand", "You can lift it", "It helps you throw and carry"]
+
+[[words]]
+word = "TOOTH"
+category = "body"
+hints = ["You use it to bite and chew", "The tooth fairy is linked with it", "You brush it every day"]
+
+[[words]]
+word = "FINGER"
+category = "body"
+hints = ["It is part of your hand", "You may point with it", "You use it to hold a pencil"]
+
+[[words]]
+word = "ELBOW"
+category = "body"
+hints = ["It bends your arm", "It is a joint", "You might rest it on a table"]
+
+[[words]]
+word = "ANKLE"
+category = "body"
+hints = ["It connects your foot and leg", "It helps you balance", "You can twist it while running"]
+
+[[words]]
+word = "STOMACH"
+category = "body"
+hints = ["It helps digest food", "You may feel hungry there", "It is in the middle of your body"]
+
+[[words]]
+word = "SHOULDER"
+category = "body"
+hints = ["It connects your arm to your body", "You might shrug it", "A backpack strap rests on it"]
+
+[[words]]
+word = "SKELETON"
+category = "body"
+hints = ["It is made of bones", "It supports your body", "It gives your body shape"]
+
+[[words]]
+word = "HEARTBEAT"
+category = "body"
+hints = ["It is the sound of your heart working", "A doctor may listen for it", "It keeps a steady rhythm"]

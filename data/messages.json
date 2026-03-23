@@ -1,0 +1,46 @@
+{
+  "enemy_destroyed": [
+    { "text": "Target erased", "weight": 6 },
+    { "text": "Clean hit", "weight": 5 },
+    { "text": "Hostile eliminated", "weight": 4 },
+    { "text": "Flight path cleared", "weight": 3 }
+  ],
+  "damage_taken": [
+    { "text": "Direct hit", "weight": 6 },
+    { "text": "Shields rattled", "weight": 4 },
+    { "text": "Hull took a beating", "weight": 3 },
+    { "text": "Impact across the bow", "weight": 2 }
+  ],
+  "crate_collected": [
+    { "text": "Crate locked in", "weight": 5 },
+    { "text": "Supply pod secured", "weight": 4 },
+    { "text": "Cargo hauled aboard", "weight": 3 },
+    { "text": "Recovery clamps engaged", "weight": 2 }
+  ],
+  "crate_missed": [
+    { "text": "Crate slipped past", "weight": 5 },
+    { "text": "You missed the window", "weight": 4 },
+    { "text": "Cargo drifted out of reach", "weight": 3 },
+    { "text": "The pod vanished into the dark", "weight": 2 }
+  ],
+  "win": [
+    { "text": "Mission complete", "weight": 6 },
+    { "text": "Warp lane cleared", "weight": 3 },
+    { "text": "Sector secured", "weight": 2 }
+  ],
+  "lose_fuel": [
+    { "text": "Fuel exhausted. You drift in silence.", "weight": 5 },
+    { "text": "Engines starved out. The ship keeps coasting.", "weight": 3 },
+    { "text": "The tanks ran dry and the stars stopped moving.", "weight": 2 }
+  ],
+  "lose_hull": [
+    { "text": "Hull breach. The ship comes apart around you.", "weight": 5 },
+    { "text": "Critical failure. The cockpit flashes white.", "weight": 3 },
+    { "text": "One last impact and the hull gives way.", "weight": 2 }
+  ],
+  "lose_abandon": [
+    { "text": "Self-destruct armed. The ship blooms into scrap.", "weight": 5 },
+    { "text": "You punch out and leave the hull to detonate.", "weight": 3 },
+    { "text": "Abandon ship confirmed. The reactor consumes the frame.", "weight": 2 }
+  ]
+}
