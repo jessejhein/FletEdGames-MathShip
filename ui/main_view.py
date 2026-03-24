@@ -93,9 +93,13 @@ class MainView(ft.Column):
             ),
         )
         self.speed_group = ft.RadioGroup(
-            value=GameSpeed.EASY.value,
+            value=GameSpeed.TRAINEE.value,
             content=ft.Column(
                 controls=[
+                    ft.Radio(
+                        value=GameSpeed.TRAINEE.value,
+                        label="Trainee (20s)\nCadet clearance - fundamentals practice",
+                    ),
                     ft.Radio(
                         value=GameSpeed.EASY.value,
                         label="Easy (12s)\nTraining wheels - learn the patterns",
@@ -136,7 +140,7 @@ class MainView(ft.Column):
             ),
         )
         self.distractor_group = ft.RadioGroup(
-            value="easy",
+            value="hard",
             content=ft.Column(
                 controls=[
                     ft.Row(
@@ -158,7 +162,7 @@ class MainView(ft.Column):
             ),
         )
         self.math_only_switch = ft.Switch(
-            value=False,
+            value=True,
             label="Math Only Mode",
             active_color=PALETTE["black"],
             inactive_thumb_color=PALETTE["mid"],
@@ -233,7 +237,6 @@ class MainView(ft.Column):
                     tight=True,
                 ),
                 self.fuel_bar,
-                self.abandon_button,
             ],
             alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
         )
@@ -258,7 +261,12 @@ class MainView(ft.Column):
             padding=24,
         )
         self.play_area = ft.Column(
-            controls=[top_row, self.game_area, self.question_panel],
+            controls=[
+                top_row,
+                self.game_area,
+                self.question_panel,
+                self.abandon_button,
+            ],
             horizontal_alignment=ft.CrossAxisAlignment.CENTER,
             spacing=18,
             expand=True,
@@ -409,7 +417,7 @@ class MainView(ft.Column):
 
     def selected_speed(self) -> GameSpeed:
         """Return the selected clock speed."""
-        return GameSpeed(self.speed_group.value or GameSpeed.EASY.value)
+        return GameSpeed(self.speed_group.value or GameSpeed.TRAINEE.value)
 
     def selected_question_type(self) -> QuestionType:
         """Return the selected question type."""
@@ -418,7 +426,7 @@ class MainView(ft.Column):
 
     def selected_distractor_mode(self) -> str:
         """Return the selected distractor difficulty."""
-        return self.distractor_group.value or "easy"
+        return self.distractor_group.value or "hard"
 
     def selected_math_only_mode(self) -> bool:
         """Return whether prompt text should stay in strict fact format."""

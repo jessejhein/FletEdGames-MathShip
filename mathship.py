@@ -79,9 +79,8 @@ class MathShipApp:
             self.game.submit_answer(answer=answer)
 
     def _handle_play_again(self) -> None:
-        """Restart the current game mode."""
-        if self.game is not None:
-            self.game.new_game()
+        """Return to menu with previous settings preserved for editing."""
+        self.view.show_menu()
 
     def _handle_abandon(self) -> None:
         """Trigger an immediate abandoned-ship loss."""

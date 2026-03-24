@@ -2,7 +2,7 @@
 State models for MathShip.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from enum import Enum, auto
 from typing import Optional
 
@@ -48,6 +48,8 @@ class GameState:
     best_streak: int = 0
     game_over_reason: str = ""
     countdown_seconds_remaining: float = 0.0
+    question_start_time: Optional[float] = None
+    correct_answer_times: list[float] = field(default_factory=list)
 
     @property
     def health_segments(self) -> int:
@@ -87,3 +89,10 @@ class GameState:
         if self.countdown_seconds_remaining > 1.0:
             return "1"
         return "GO!"
+
+    @property
+    def average_correct_answer_time(self) -> Optional[float]:
+        """Return the mean response time for correct answers."""
+        if not self.correct_answer_times:
+            return None
+        return sum(self.correct_answer_times) / len(self.correct_answer_times)

@@ -5,6 +5,7 @@ Core game orchestration for MathShip.
 import logging
 import json
 import random
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Optional
@@ -162,6 +163,9 @@ class Game:
         self.state.last_answer_correct = is_correct
 
         if is_correct:
+            if self.state.question_start_time is not None:
+                elapsed = time.monotonic() - self.state.question_start_time
+                self.state.correct_answer_times.append(elapsed)
             self.state.questions_correct += 1
             self.state.current_streak += 1
             self.state.best_streak = max(self.state.best_streak, self.state.current_streak)
@@ -207,6 +211,7 @@ class Game:
         self.state.last_feedback = ""
         self.state.last_answer_correct = None
         self.state.selected_answer = None
+        self.state.question_start_time = time.monotonic()
 
     def _finish_countdown(self) -> None:
         """Start live gameplay after the opening countdown."""
@@ -259,6 +264,7 @@ class Game:
 
         self.state.current_question = None
         self.state.current_encounter = None
+        self.state.question_start_time = None
         self.state.status = GameStatus.PLAYING
         self.state.next_encounter_in = self._resolver.next_delay(
             delay_min=self.config.encounter_delay_min,

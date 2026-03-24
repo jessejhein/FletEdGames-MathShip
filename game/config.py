@@ -19,6 +19,7 @@ class GameLength(str, Enum):
 class GameSpeed(str, Enum):
     """Supported countdown pressure presets."""
 
+    TRAINEE = "trainee"
     EASY = "easy"
     MEDIUM = "medium"
     HARD = "hard"
@@ -58,18 +59,21 @@ QUESTION_COUNTS = {
 }
 
 SECONDS_PER_QUESTION = {
+    GameSpeed.TRAINEE: 20,
     GameSpeed.EASY: 12,
     GameSpeed.MEDIUM: 6,
     GameSpeed.HARD: 3,
 }
 
 ENCOUNTER_DELAYS = {
+    GameSpeed.TRAINEE: (1.2, 1.8),
     GameSpeed.EASY: (0.8, 1.2),
     GameSpeed.MEDIUM: (0.5, 0.8),
     GameSpeed.HARD: (0.25, 0.45),
 }
 
 ANIMATION_SECONDS = {
+    GameSpeed.TRAINEE: 1.5,
     GameSpeed.EASY: 1.2,
     GameSpeed.MEDIUM: 1.0,
     GameSpeed.HARD: 0.8,

@@ -82,13 +82,16 @@ class ResultsScreen(ft.Container):
         time_left = max(0, int(state.fuel_seconds))
         minutes = time_left // 60
         seconds = time_left % 60
-        self._stats.value = (
-            f"Time remaining: {minutes:02d}:{seconds:02d}\n"
-            f"Correct answers: {state.questions_correct}\n"
-            f"Wrong answers: {state.questions_wrong}\n"
-            f"Accuracy: {state.accuracy:.0f}%\n"
-            f"Best streak: {state.best_streak}"
-        )
+        stats_lines = [
+            f"Time remaining: {minutes:02d}:{seconds:02d}",
+            f"Correct answers: {state.questions_correct}",
+            f"Wrong answers: {state.questions_wrong}",
+            f"Accuracy: {state.accuracy:.0f}%",
+            f"Best streak: {state.best_streak}",
+        ]
+        if state.average_correct_answer_time is not None:
+            stats_lines.append(f"Avg response: {state.average_correct_answer_time:.1f}s")
+        self._stats.value = "\n".join(stats_lines)
 
     def hide(self) -> None:
         """Hide the overlay."""
