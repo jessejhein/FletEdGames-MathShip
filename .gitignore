@@ -25,3 +25,6 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local server config (working directory only)
+server_config.json
